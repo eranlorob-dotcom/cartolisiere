@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<title>Cartolisière</title>
+<meta name="claude:search" content="Site web de Cartolisière, une entreprise de cartes web interactives et d'analyse spatiale en aménagement du territoire. On glisse un curseur entre deux cartes de Rimouski, on ouvre deux démonstrations et on parcourt les services. Page d'accueil colorée, en jaune, vert forêt et corail.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cartes web interactives, analyses spatiales et services conseils pour les consultants en aménagement, les villes et les MRC du Québec.">
+<meta property="og:title" content="Cartolisière">
+<meta property="og:description" content="Cartes web interactives et analyses spatiales en aménagement du territoire.">
+<meta property="og:locale" content="fr_CA">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#cartes">Aller au contenu</a>
+<nav aria-label="Navigation principale">
+ <a class="logo" href="#haut"><img src="img/logo.svg" alt="" width="36" height="36">Cartolisière</a>
+ <a href="#cartes">Cartes</a><a class="m" href="#services">Services</a><a class="m" href="#demarche">Démarche</a><a href="#contact">Contact</a>
+</nav>
+<main id="haut">
+<div class="lis" id="lis">
+ <div class="lay"><img src="img/zonage.webp" alt="Carte du zonage de Rimouski, colorée selon l'usage dominant" width="2600" height="1300" fetchpriority="high"><h1 class="t">Le territoire se lit mieux quand on peut l’explorer</h1></div>
+ <div class="lay b"><img src="img/marche.webp" alt="Carte de Rimouski montrant les logements situés à distance de marche d'un parc" width="2600" height="1300"><div class="t" aria-hidden="true">Le territoire se lit mieux quand on peut l’explorer</div></div>
+ <input id="x" type="range" min="0" max="100" step="0.5" value="64" aria-label="Déplacer la limite entre la carte du zonage et la carte de l'accès aux parcs">
+ <div class="bar" aria-hidden="true"><span class="g">Zonage</span><span class="d">Accès aux parcs</span></div>
+</div>
+
+<section class="band intro">
+ <div><p>Cartolisière transforme les plans, les règlements et les données d’aménagement en cartes web interactives, et en analyses qui aident à décider.</p>
+ <div class="cta"><a class="btn" href="#cartes">Essayer les cartes</a><a class="btn o" href="#contact">Parler d’un projet</a></div></div>
+ <ul class="cle">
+  <li><i style="background:#fff;box-shadow:inset 0 0 0 3px var(--foret)"></i><span><span class="k">Glissez la limite sur la carte.</span>Le même secteur de Rimouski, lu de deux façons.</span></li>
+  <li><i class="r" style="background:var(--soleil);box-shadow:0 0 0 2px var(--foret)"></i><span>Point jaune : logements à 400 m de marche ou moins d’un parc d’au moins 0,5 hectare.</span></li>
+  <li><i class="r" style="background:var(--corail);box-shadow:0 0 0 2px var(--foret)"></i><span>Point corail : logements plus éloignés.</span></li>
+ </ul>
+</section>
+
+<section class="band" id="cartes">
+ <h2>Deux cartes à essayer</h2>
+ <article class="demo">
+  <a class="vue" href="cartes/zonage-rimouski.html" aria-label="Ouvrir la carte de zonage"><img src="img/apercu-zonage.webp" alt="Aperçu de la carte de zonage : une zone sélectionnée et sa fiche" width="1280" height="860" loading="lazy"></a>
+  <div><p class="num">1 066</p><p>zones consultables par adresse ou par numéro</p>
+  <h3>Le zonage, à partir d’une adresse</h3>
+  <p>On tape une adresse, on voit sa zone et ses contraintes naturelles, puis on ouvre la grille des usages de la Ville. Chaque zone a son propre lien à partager.</p>
+  <a class="btn" href="cartes/zonage-rimouski.html">Ouvrir la carte de zonage</a></div>
+ </article>
+ <article class="demo">
+  <a class="vue" href="cartes/acces-parcs-rimouski.html" aria-label="Ouvrir la carte de l'accès aux parcs"><img src="img/apercu-parcs.webp" alt="Aperçu de la carte de l'accès aux parcs : un parc simulé et les logements qu'il dessert" width="1280" height="860" loading="lazy"></a>
+  <div><p class="num">61 %</p><p>des logements analysés ont un parc à 400 m de marche ou moins</p>
+  <h3>L’effet d’un nouveau parc, avant de le construire</h3>
+  <p>On choisit un terrain non aménagé, on y simule un parc et le calcul se refait aussitôt. Le terrain le mieux placé desservirait 429 logements de plus.</p>
+  <a class="btn" href="cartes/acces-parcs-rimouski.html">Simuler un parc</a></div>
+ </article>
+ <p class="src">Démonstrations non officielles, réalisées sans mandat de la Ville. Données : <a href="https://www.donneesquebec.ca/recherche/organization/ville-de-rimouski">Ville de Rimouski, Données Québec</a>, <a href="https://www.donneesquebec.ca/licence/#cc-by">CC BY 4.0</a>, versions du 1<sup>er</sup> décembre 2026, simplifiées et transformées. Seuls les documents de la Ville font foi.</p>
+</section>
+
+<section class="band sv" id="services">
+ <h2>Partir de la question, pas du logiciel</h2>
+ <ul class="q">
+  <li><h3>Qu’est-ce qui est permis sur ce terrain ?</h3><div><b>Carte interactive de règlement</b><p>Zonage, affectations, contraintes et grilles réunis sur une carte. <a href="cartes/zonage-rimouski.html">Voir l’exemple</a></p></div></li>
+  <li><h3>Qui peut s’y rendre à pied ?</h3><div><b>Analyse d’accès à pied</b><p>Parcs, écoles ou commerces, mesurés le long des rues et des sentiers. <a href="cartes/acces-parcs-rimouski.html">Voir l’exemple</a></p></div></li>
+  <li><h3>Qu’est-ce que ce projet changerait ?</h3><div><b>Scénarios d’aménagement</b><p>Des options comparées sur la carte, avec des chiffres à débattre en atelier ou en consultation.</p></div></li>
+  <li><h3>Où les enjeux se superposent-ils ?</h3><div><b>Diagnostic croisé</b><p>Plusieurs indicateurs combinés pour repérer les secteurs à regarder en premier.</p></div></li>
+  <li><h3>De quoi notre territoire est-il fait ?</h3><div><b>Portrait territorial</b><p>Population, milieu bâti et milieux naturels, pour appuyer un plan d’urbanisme ou un schéma d’aménagement.</p></div></li>
+  <li><h3>Par où commencer avec nos données ?</h3><div><b>Services conseils</b><p>Choix des données, de la méthode et de la forme de carte qui convient au projet.</p></div></li>
+ </ul>
+</section>
+
+<section class="band dm" id="demarche">
+ <h2>Comment se déroule un projet</h2>
+ <ol>
+  <li><h3>Cadrer</h3><p>On précise la question, le public de la carte et les données disponibles, les vôtres ou celles qui sont ouvertes.</p></li>
+  <li><h3>Construire</h3><p>Vous essayez une première version dans votre navigateur et vous la commentez avant la finition.</p></li>
+  <li><h3>Remettre</h3><p>La carte prend vos couleurs. Les sources, la méthode et les limites sont écrites dans la carte.</p></li>
+ </ol>
+ <div class="liv">
+  <p><strong>Consultants en aménagement</strong>La carte web en sous-traitance. Vous gardez l’analyse et la relation avec votre client.</p>
+  <p><strong>Villes</strong>Des règlements et des projets que la population peut consulter par adresse.</p>
+  <p><strong>MRC</strong>Une lecture commune du territoire, d’une municipalité à l’autre.</p>
+ </div>
+</section>
+
+<section class="band ct" id="contact">
+ <h2>Quelle question posez-vous à votre territoire ?</h2>
+ <div id="joindre"><p><strong>Coordonnées à venir.</strong> D’ici là, les deux cartes sont ouvertes à l’essai.</p><div class="cta"><a class="btn" href="#cartes">Essayer les cartes</a></div></div>
+</section>
+</main>
+<footer class="band">
+ <p>Cartolisière. Cartes web et analyses spatiales au Québec.</p>
+ <p>Ce site n’utilise ni témoin ni outil de suivi.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
