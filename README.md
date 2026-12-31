@@ -15,9 +15,9 @@ Site statique, sans étape de compilation : ouvrir `index.html` suffit.
 1. **Settings > Pages**
 2. Source : **Deploy from a branch**, branche `main`, dossier `/ (root)`
 
-## Afficher une adresse courriel
+## Changer l'adresse courriel
 
-Remplir `COURRIEL` au début de `site.js`.
+Modifier le lien `mailto:` dans la section Contact de `index.html`.
 
 ## Données et licences
 
